@@ -9,7 +9,7 @@ The project presentation link (In Canva): [Click Here To Go To Canva](https://ww
 
 Project presentation download link (Pdf) (Does not contain the video): [Click Here To Download](https://github.com/Latte248/SpaceSoftware/raw/main/Space%20Software.pdf)
 
-Project presentation download link (Pptx): [Click Here To Download](https://github.com/Latte248/SpaceSoftware/blob/main/Space%20Software.pptx)
+Project presentation download link (Pptx): [Click Here To Download](https://github.com/Latte248/SpaceSoftware/raw/main/Space%20Software.pptx)
 
 ## How to use the model
 
