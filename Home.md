@@ -11,12 +11,8 @@ Project presentation download link (Pdf) (Does not contain the video): [Click He
 
 Project presentation download link (Pptx): [Click Here To Download](https://github.com/Latte248/SpaceSoftware/blob/main/Space%20Software.pptx)
 
-## How to use the code
+## How to use the model
 
-### How to use the model on Roboflow
+Go to [Roboflow dataset](https://universe.roboflow.com/talha-y-demirbilek/nasa-nrx2h) and upload an image to there the dataset can also be downloaded from the same page
 
-Go to [Robotop Dataset](https://universe.roboflow.com/talha-y-demirbilek/nasa-nrx2h) and upload a file to there the model will give a prediction on what it is
-
-### How to use the model with a python script
-
-1)Download [The Python File](https://github.com/Latte248/SpaceSoftware/blob/main/code.py)
+Or alternatively the [Python Script](https://github.com/Latte248/SpaceSoftware/blob/main/code.py) can also be used to test the model to use it change the api keys, paths etc. to your own ones
