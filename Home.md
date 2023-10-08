@@ -13,6 +13,6 @@ Project presentation download link (Pptx): [Click Here To Download](https://gith
 
 ## How to use the model
 
-Go to [Roboflow dataset](https://universe.roboflow.com/talha-y-demirbilek/nasa-nrx2h) and upload an image to there the dataset can also be downloaded from the same page
+Go to [Roboflow Dataset](https://universe.roboflow.com/talha-y-demirbilek/nasa-nrx2h) and upload an image to there the dataset can also be downloaded from the same page
 
 Or alternatively the [Python Script](https://github.com/Latte248/SpaceSoftware/blob/main/code.py) can also be used to test the model to use it change the api keys, paths etc. to your own ones
